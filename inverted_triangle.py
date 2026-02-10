@@ -1,9 +1,6 @@
 #!/usr/bin/env python3
-# Inverted triangle
-rows = 5
-for i in range(rows, 0, -1):
-    for j in range(rows - i):
-        print(" ", end="")
-    for j in range(2 * i - 1):
-        print("*", end="")
-    print()
+# Inverted (equilateral) triangle
+stars = [4, 3, 2, 1]
+for i, count in enumerate(stars):
+    print("  " + " " * i, end="")
+    print("* " * count)
